@@ -1,0 +1,23 @@
+﻿  Actor.cpp
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Actor.cpp(8,12): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Actor.cpp(9,12): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  Background.cpp
+  Enemy.cpp
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Enemy.cpp(12,8): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  Game.cpp
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Game.cpp(58,56): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Game.cpp(58,35): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+  GameLayer.cpp
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\GameLayer.cpp(127,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\GameLayer.cpp(127,31): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+  Layer.cpp
+  Main.cpp
+  Player.cpp
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Player.cpp(11,8): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Player.cpp(12,8): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Player.cpp(25,28): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Player.cpp(25,25): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+  Projectile.cpp
+C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Clase1-Videojuegos\Projectile.cpp(10,8): warning C4244: '=': conversión de 'float' a 'int'; posible pérdida de datos
+  Generando código...
+  Clase1-Videojuegos.vcxproj -> C:\Users\Jorge Puente\source\repos\Clase1-Videojuegos\Debug\Clase1-Videojuegos.exe
